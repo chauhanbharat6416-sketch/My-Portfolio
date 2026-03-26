@@ -174,10 +174,11 @@
       </div>
 
       <div class="contact-right">
-        <form class="contact-form">
-          <input type="text" placeholder="Your Name" class="form-input">
-          <input type="email" placeholder="Your Email" class="form-input">
-          <textarea placeholder="Your Message" rows="5" class="form-input form-textarea"></textarea>
+        <form class="contact-form" id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" class="form-input" required>
+          <input type="email" id="email" placeholder="Your Email" class="form-input" required>
+          <textarea id="message" placeholder="Your Message" rows="5" class="form-input form-textarea"
+            required></textarea>
           <button type="submit" class="btn-primary">Send Message</button>
         </form>
       </div>
@@ -185,6 +186,7 @@
     </div>
   </section>
 
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
   <script src="script.js"></script>
 </body>
 
